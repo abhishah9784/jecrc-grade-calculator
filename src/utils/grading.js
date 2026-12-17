@@ -21,14 +21,78 @@ export const COMPONENT_WEIGHT = {
 };
 
 export const GRADE_SCALE = [
-  { grade: 'O', min: 90, points: 10, label: 'Outstanding', badgeClass: 'bg-emerald-100 text-emerald-800 border-emerald-200' },
-  { grade: 'A+', min: 85, points: 9.5, label: 'Excellent', badgeClass: 'bg-teal-100 text-teal-800 border-teal-200' },
-  { grade: 'A', min: 75, points: 9, label: 'Very Good', badgeClass: 'bg-sky-100 text-sky-800 border-sky-200' },
-  { grade: 'B', min: 65, points: 8, label: 'Good', badgeClass: 'bg-indigo-100 text-indigo-800 border-indigo-200' },
-  { grade: 'C', min: 55, points: 7, label: 'Average', badgeClass: 'bg-amber-100 text-amber-800 border-amber-200' },
-  { grade: 'D', min: 45, points: 6, label: 'Below Average', badgeClass: 'bg-orange-100 text-orange-800 border-orange-200' },
-  { grade: 'E', min: 35, points: 5, label: 'Pass', badgeClass: 'bg-yellow-100 text-yellow-800 border-yellow-200' },
-  { grade: 'F', min: 0, points: 0, label: 'Fail', badgeClass: 'bg-rose-100 text-rose-800 border-rose-200' },
+  {
+    grade: 'O',
+    min: 90,
+    points: 10,
+    label: 'Outstanding',
+    color: '#10b981',
+    badgeClass:
+      'bg-emerald-100 text-emerald-800 border-emerald-200 dark:bg-emerald-500/15 dark:text-emerald-300 dark:border-emerald-500/30',
+  },
+  {
+    grade: 'A+',
+    min: 85,
+    points: 9.5,
+    label: 'Excellent',
+    color: '#14b8a6',
+    badgeClass:
+      'bg-teal-100 text-teal-800 border-teal-200 dark:bg-teal-500/15 dark:text-teal-300 dark:border-teal-500/30',
+  },
+  {
+    grade: 'A',
+    min: 75,
+    points: 9,
+    label: 'Very Good',
+    color: '#0ea5e9',
+    badgeClass:
+      'bg-sky-100 text-sky-800 border-sky-200 dark:bg-sky-500/15 dark:text-sky-300 dark:border-sky-500/30',
+  },
+  {
+    grade: 'B',
+    min: 65,
+    points: 8,
+    label: 'Good',
+    color: '#6366f1',
+    badgeClass:
+      'bg-indigo-100 text-indigo-800 border-indigo-200 dark:bg-indigo-500/15 dark:text-indigo-300 dark:border-indigo-500/30',
+  },
+  {
+    grade: 'C',
+    min: 55,
+    points: 7,
+    label: 'Average',
+    color: '#f59e0b',
+    badgeClass:
+      'bg-amber-100 text-amber-800 border-amber-200 dark:bg-amber-500/15 dark:text-amber-300 dark:border-amber-500/30',
+  },
+  {
+    grade: 'D',
+    min: 45,
+    points: 6,
+    label: 'Below Average',
+    color: '#f97316',
+    badgeClass:
+      'bg-orange-100 text-orange-800 border-orange-200 dark:bg-orange-500/15 dark:text-orange-300 dark:border-orange-500/30',
+  },
+  {
+    grade: 'E',
+    min: 35,
+    points: 5,
+    label: 'Pass',
+    color: '#eab308',
+    badgeClass:
+      'bg-yellow-100 text-yellow-800 border-yellow-200 dark:bg-yellow-500/15 dark:text-yellow-300 dark:border-yellow-500/30',
+  },
+  {
+    grade: 'F',
+    min: 0,
+    points: 0,
+    label: 'Fail',
+    color: '#f43f5e',
+    badgeClass:
+      'bg-rose-100 text-rose-800 border-rose-200 dark:bg-rose-500/15 dark:text-rose-300 dark:border-rose-500/30',
+  },
 ];
 
 export const GRADE_MAP = Object.fromEntries(GRADE_SCALE.map((g) => [g.grade, g]));
